@@ -3,7 +3,7 @@
 Code, generated item sets, pre-registration records and experiment records for the paper
 
 > **Auditing Higher-Order Theory-of-Mind Items for Shortcuts: One Rule Solves ToMBench's Second-Order False-Belief Questions**
-> Jiada Zhao (Independent Researcher; ORCID [0009-0004-3602-3770](https://orcid.org/0009-0004-3602-3770)) · paper@zhaojiada.com · repository: `https://github.com/jiada00/tom-shortcut-audit` · paper link: `PAPER_URL_TBD` · DOI: `DOI_TBD`
+> Jiada Zhao (Independent Researcher; ORCID [0009-0004-3602-3770](https://orcid.org/0009-0004-3602-3770)) · paper@zhaojiada.com · repository: `https://github.com/jiada00/tom-shortcut-audit` · paper link: `https://arxiv.org/abs/ARXIV_ID_TBD` · DOI: `DOI_TBD`
 
 This is a whitelisted export of the files the paper needs, with local paths turned into parameters.
 It is **not** the development repository: its commit history, private notes and sealed material are not included.
@@ -17,7 +17,7 @@ It is **not** the development repository: its commit history, private notes and 
 | `data/` | non-sealed generated item sets (gzip) + `MANIFEST.tsv` (sha256 of every payload file; the licence file and the manifest itself are not listed); `data/LICENSE` is CC BY 4.0 |
 | `records/` | experiment reports, run logs and rule-verdict tables for exp005–exp030 (`INDEX.tsv` has sha256) |
 | `PREREGISTRATIONS.md` | the criteria sections written before the data, verbatim, with original-repository commit hash, author date and sha256 |
-| `hf/` | draft model card and adapter hashes for the LoRA probe (nothing uploaded) |
+| `hf/` | model card and adapter hashes for the LoRA probe (the weights are distributed separately on Hugging Face, `jiusi00/tom-shortcut-audit-lora`) |
 | `THIRD_PARTY.md` | third-party benchmarks and models: licence, source, what we ship |
 | `scan.md` | the sanitisation scan report for this export (0 unresolved hits) |
 | `WHITELIST.tsv`, `GENERATED.txt` | every exported file and why (copied files / generated files) |
