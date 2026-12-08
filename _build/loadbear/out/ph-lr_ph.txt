@@ -1,0 +1,12 @@
+shallow next top coef: trank5=-2.40, trank1=+1.93, trank2=+1.89, pn0_none=-1.10, trank0=-1.10, pn0_noaccept=-0.98
+shallow why top coef: k=-1.92, len=+1.80, pn2_noaccept=+1.47, is_self=-0.94, pn0_none=+0.56, pn0_static=+0.49
+L-ph-shallow           dev-cv  next2:0.03 next3:0.10 next4:0.20 why2:0.15 why3:0.03 why4:0.17
+L-ph-shallow           dev→val next2:0.00 next3:0.15 next4:0.15 why2:0.10 why3:0.03 why4:0.23
+shallow-spk next top coef: pn1_spk_static_before=+3.00, pn2_spk_static_before=+2.99, trank5=-2.26, trank1=+1.82, trank2=+1.76, pn1_none=-1.69
+shallow-spk why top coef: k=-1.90, len=+1.77, pn2_noaccept=+1.06, pn2_spk_static_before=+0.98, pn1_spk_static_before=+0.97, is_self=-0.96
+L-ph-shallow-spk       dev-cv  next2:0.03 next3:0.55* next4:0.55* why2:0.15 why3:0.05 why4:0.20
+L-ph-shallow-spk       dev→val next2:0.00 next3:0.47* next4:0.55* why2:0.15 why3:0.05 why4:0.25
+noacc-plus next top coef: full_spk=+6.21, sup_timed=+0.85, trank2=+0.69, pn1_noaccept=+0.56, is_static_before=+0.52, pn2_spk_static_before=+0.51
+noacc-plus why top coef: full_spk=+3.86, is_static_before=+1.89, sup_timed=+1.17, is_static=+1.09, pn0_spk_static_before=-1.08, len=+1.02
+L-ph-noacc-plus        dev-cv  next2:0.95* next3:0.95* next4:0.97* why2:0.62* why3:0.72* why4:0.53*
+L-ph-noacc-plus        dev→val next2:0.90* next3:0.93* next4:0.97* why2:0.47* why3:0.53* why4:0.50*

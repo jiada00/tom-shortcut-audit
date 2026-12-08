@@ -1,0 +1,11 @@
+p(succ=10|n=40,b=.037) = 1.467075824677978e-06  thr 8.333333333333334e-05
+U-term2                      dev1  next2:0.21 next3:0.20 next4:0.16 why2:0.04 why3:0.04 why4:0.04
+U-term2                      val1  next2:0.20 next3:0.16 next4:0.15 why2:0.04 why3:0.04 why4:0.04
+U-none+static                dev1  next2:0.01 next3:0.00 next4:0.00 why2:0.04 why3:0.04 why4:0.04
+U-none+static                val1  next2:0.03 next3:0.00 next4:0.00 why2:0.04 why3:0.04 why4:0.04
+U-none+static_before         dev1  next2:0.16 next3:0.15 next4:0.16 why2:0.04 why3:0.04 why4:0.04
+U-none+static_before         val1  next2:0.17 next3:0.17 next4:0.13 why2:0.04 why3:0.04 why4:0.04
+U-noaccept+static_before     dev1  next2:0.37* next3:0.26* next4:0.33* why2:0.04 why3:0.04 why4:0.04
+U-noaccept+static_before     val1  next2:0.40* next3:0.35* next4:0.24* why2:0.04 why3:0.04 why4:0.04
+U-none+noaccept              dev1  next2:0.23 next3:0.18 next4:0.21 why2:0.04 why3:0.04 why4:0.04
+U-none+noaccept              val1  next2:0.24* next3:0.20 next4:0.16 why2:0.04 why3:0.04 why4:0.04

@@ -1,0 +1,286 @@
+{
+ "seed": 20261202,
+ "prompts_py_sha256": "b8c699b8e10f40ad9466734d8aa08c9963060d61eb8eb3a994444989fd8a30b4",
+ "decoding": "同提示、非思考（enable_thinking=false）、贪心（temperature=0）；各行 gen 字段给 max_tokens",
+ "datasets": {
+  "cmmlu": {
+   "url": "https://modelscope.cn/datasets/opencompass/cmmlu (official: https://github.com/haonan-li/CMMLU)",
+   "version": "cmmlu_v1_0_1.zip (test split)",
+   "license": "CC BY-NC-SA 4.0 (官方 README 正文；镜像元数据标 CC BY-NC，12-08 更正)",
+   "note": "按学科均衡抽样；评测用，不再分发原题",
+   "n": 1000,
+   "strata": {
+    "agronomy": 15,
+    "anatomy": 15,
+    "ancient_chinese": 15,
+    "arts": 15,
+    "astronomy": 15,
+    "business_ethics": 15,
+    "chinese_civil_service_exam": 15,
+    "chinese_driving_rule": 15,
+    "chinese_food_culture": 15,
+    "chinese_foreign_policy": 15,
+    "chinese_history": 15,
+    "chinese_literature": 15,
+    "chinese_teacher_qualification": 15,
+    "clinical_knowledge": 15,
+    "college_actuarial_science": 15,
+    "college_education": 15,
+    "college_engineering_hydrology": 15,
+    "college_law": 15,
+    "college_mathematics": 15,
+    "college_medical_statistics": 15,
+    "college_medicine": 15,
+    "computer_science": 15,
+    "computer_security": 15,
+    "conceptual_physics": 15,
+    "construction_project_management": 15,
+    "economics": 15,
+    "education": 15,
+    "electrical_engineering": 15,
+    "elementary_chinese": 15,
+    "elementary_commonsense": 15,
+    "elementary_information_and_technology": 15,
+    "elementary_mathematics": 15,
+    "ethnology": 15,
+    "food_science": 15,
+    "genetics": 15,
+    "global_facts": 15,
+    "high_school_biology": 15,
+    "high_school_chemistry": 15,
+    "high_school_geography": 15,
+    "high_school_mathematics": 15,
+    "high_school_physics": 15,
+    "high_school_politics": 15,
+    "human_sexuality": 15,
+    "international_law": 15,
+    "journalism": 15,
+    "jurisprudence": 15,
+    "legal_and_moral_basis": 15,
+    "logical": 15,
+    "machine_learning": 15,
+    "management": 15,
+    "marketing": 15,
+    "marxist_theory": 15,
+    "modern_chinese": 15,
+    "nutrition": 15,
+    "philosophy": 15,
+    "professional_accounting": 15,
+    "professional_law": 15,
+    "professional_medicine": 15,
+    "professional_psychology": 15,
+    "public_relations": 15,
+    "security_study": 15,
+    "sociology": 15,
+    "sports_science": 14,
+    "traditional_chinese_medicine": 14,
+    "virology": 14,
+    "world_history": 14,
+    "world_religions": 14
+   },
+   "frozen_file": "frozen/cmmlu.jsonl",
+   "frozen_sha256": "5eb28ca83402d8081146a77df547a2fc447575d590977964c71b226f357bdc00",
+   "ids_file": "_build/evalpack/ids/cmmlu.txt",
+   "ids_sha256": "96ddc743b12553de201baa9e3f359f0aa136d3ed27fb41bdd5b715209864bf95",
+   "raw_files": {
+    "cmmlu/cmmlu_v1_0_1.zip": "22ecf70b28bef447ee7d8aa5fe144f56996762f901a8537b03b7693773c672a6"
+   },
+   "gold_dist": {
+    "A": 264,
+    "D": 253,
+    "C": 253,
+    "B": 230
+   }
+  },
+  "gsm8k": {
+   "url": "https://modelscope.cn/datasets/AI-ModelScope/gsm8k (official: https://github.com/openai/grade-school-math)",
+   "version": "main/test (1319 题)",
+   "license": "MIT",
+   "note": "test 集简单随机抽样",
+   "n": 500,
+   "strata": {
+    "all": 500
+   },
+   "frozen_file": "frozen/gsm8k.jsonl",
+   "frozen_sha256": "643c33cfc4fb4ed3ab686b99a27ca830f90b9cd42c21c19b6aedebfdc1a9e66e",
+   "ids_file": "_build/evalpack/ids/gsm8k.txt",
+   "ids_sha256": "5455f741760d7824d86cad22077f60471c52b2652200269b6e608fb18345c60f",
+   "raw_files": {
+    "gsm8k/main/test-00000-of-00001.parquet": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59"
+   },
+   "gold_dist": {
+    "4": 17,
+    "2": 15,
+    "5": 15,
+    "20": 14,
+    "12": 14,
+    "15": 13,
+    "3": 11,
+    "10": 11
+   }
+  },
+  "tomi": {
+   "url": "https://github.com/facebookresearch/ToMi",
+   "version": "git dea2bca9b366c41cdab0bd717353cc02453e193e, tomi_balanced_story_types.zip fb_all_test",
+   "license": "CC BY-NC 4.0 (仓库 LICENSE)",
+   "note": "Le et al. 2019 EMNLP；按题型 9 层分层；自由作答，判分=地点名精确匹配（见 score.py）",
+   "n": 200,
+   "strata": {
+    "first_order_0_no_tom": 23,
+    "first_order_1_no_tom": 23,
+    "first_order_1_tom": 22,
+    "memory": 22,
+    "reality": 22,
+    "second_order_0_no_tom": 22,
+    "second_order_0_tom": 22,
+    "second_order_1_no_tom": 22,
+    "second_order_1_tom": 22
+   },
+   "frozen_file": "frozen/tomi.jsonl",
+   "frozen_sha256": "a0363917c30ee131cf3f0685ea19b2f5700a1939b87e8aa0dd0a1a96deabd2a3",
+   "ids_file": "_build/evalpack/ids/tomi.txt",
+   "ids_sha256": "5c09bafa21055fa3fc8b176d20292e0bede8cd771bb3d21367eaf06cdd472ba7",
+   "raw_files": {
+    "tomi_gh/tomi_balanced_story_types.zip": "d8389ecf09749b4a49c56752a8ce44afac8c3d363391b5c29c8fa7032613ece6"
+   },
+   "gold_dist": {
+    "red_treasure_chest": 14,
+    "blue_pantry": 13,
+    "red_bottle": 11,
+    "green_box": 11,
+    "green_bottle": 10,
+    "red_basket": 9,
+    "blue_treasure_chest": 9,
+    "green_basket": 8
+   }
+  },
+  "hitom": {
+   "url": "https://github.com/ying-hui-he/Hi-ToM_dataset",
+   "version": "git 4279d3f783ff4f3b9fcced2a2fec9f6328683f82, Hi-ToM_data.json",
+   "license": "Apache-2.0",
+   "note": "仅取阶 0–2；(阶×故事长度×是否欺骗) 18 层分层；用原数据逐字的 Note 说明段；原 prompt 的 CoT 指令换成只输出字母",
+   "n": 200,
+   "strata": {
+    "(0, 1, False)": 12,
+    "(0, 1, True)": 12,
+    "(0, 2, False)": 11,
+    "(0, 2, True)": 11,
+    "(0, 3, False)": 11,
+    "(0, 3, True)": 11,
+    "(1, 1, False)": 11,
+    "(1, 1, True)": 11,
+    "(1, 2, False)": 11,
+    "(1, 2, True)": 11,
+    "(1, 3, False)": 11,
+    "(1, 3, True)": 11,
+    "(2, 1, False)": 11,
+    "(2, 1, True)": 11,
+    "(2, 2, False)": 11,
+    "(2, 2, True)": 11,
+    "(2, 3, False)": 11,
+    "(2, 3, True)": 11
+   },
+   "frozen_file": "frozen/hitom.jsonl",
+   "frozen_sha256": "c43975e9263b5c246edbc9ea6564a2336ab1548d8a02adf3c0d23352a74b409f",
+   "ids_file": "_build/evalpack/ids/hitom.txt",
+   "ids_sha256": "929307ad455b5a44d3b030745fc90c9af02b0b5a00aedb13d011f03ec1b2429c",
+   "raw_files": {
+    "hitom/Hi-ToM_data/Hi-ToM_data.json": "088b6c54d21d1a0d3045812f36ac8b5b342346a6a996c003738976730ac256f4"
+   },
+   "gold_dist": {
+    "L": 31,
+    "F": 23,
+    "A": 21,
+    "K": 20,
+    "N": 16,
+    "B": 14,
+    "O": 14,
+    "E": 10
+   }
+  },
+  "simpletom": {
+   "url": "https://modelscope.cn/datasets/allenai/SimpleToM (official: https://huggingface.co/datasets/allenai/SimpleToM)",
+   "version": "魔搭镜像 test.jsonl ×3 问集",
+   "license": "ODC-BY",
+   "note": "mental-state/behavior/judgment 三问集 67/67/66，各按 sev 分层；选项顺序用数据原序，金标为原 answerKey",
+   "n": 200,
+   "strata": {
+    "mental-state": {
+     "1": 23,
+     "2": 22,
+     "3": 22
+    },
+    "behavior": {
+     "1": 23,
+     "2": 22,
+     "3": 22
+    },
+    "judgment": {
+     "1": 22,
+     "2": 22,
+     "3": 22
+    }
+   },
+   "frozen_file": "frozen/simpletom.jsonl",
+   "frozen_sha256": "1f012554d74bfb9c6942ece63b7f65f985e715e8d14d0dafdf3304b255c6752b",
+   "ids_file": "_build/evalpack/ids/simpletom.txt",
+   "ids_sha256": "b56c949405dba7cd900c0a47b5d6012402957d36a56f206aaa8ed1109d2e4112",
+   "raw_files": {
+    "SimpleToM/mental-state-qa/test.jsonl": "11cf6b4d59da493fc48490d528e378228484d77f78cc79c7c74753f3487cf777",
+    "SimpleToM/behavior-qa/test.jsonl": "f8330faf307cf6d6157c04ef2147d11fa51e065348f8d8857cae6811d089f50f",
+    "SimpleToM/judgment-qa/test.jsonl": "9e55ababc9946e8fdb310b948b56fec3b964ce50b624ce91ac1c1efb727e2b8d"
+   },
+   "gold_dist": {
+    "B": 106,
+    "A": 94
+   }
+  },
+  "fantom": {
+   "url": "https://modelscope.cn/datasets/clembench-playpen/fantom (非官方镜像；官方 https://github.com/skywalker023/fantom / HF skywalker023/FANToM)",
+   "version": "魔搭镜像 short_*_fantom.json；12-02 coordinating agent 已与官方原件逐题核对：200 题 0 不一致（_build/evalpack/verify_fantom.py）",
+   "license": "MIT (官方仓库 LICENSE 与镜像卡元数据；镜像卡正文无许可文)",
+   "note": "short 版；belief_choice 100（可达性×阶分层）+ answerability_binary 50 + infoaccessibility_binary 50（yes/no 各半；去掉 no:long 之外的非 yes/no 金标——no:long 记 no）",
+   "n": 200,
+   "strata": {
+    "belief_choice": {
+     "('accessible', 'first-order')": 25,
+     "('accessible', 'second-order')": 25,
+     "('inaccessible', 'first-order')": 25,
+     "('inaccessible', 'second-order')": 25
+    },
+    "answerability": {
+     "no": 25,
+     "yes": 25
+    },
+    "infoaccessibility": {
+     "no": 25,
+     "yes": 25
+    }
+   },
+   "frozen_file": "frozen/fantom.jsonl",
+   "frozen_sha256": "8a43af58cd7bf7e8b742a5ce443dbee71ec5e921f5fd355aa6723b445cf7c5bd",
+   "ids_file": "_build/evalpack/ids/fantom.txt",
+   "ids_sha256": "19e6b055ca0c48093d7b28e1a8adcbf545c4fd642bb216de050182ea91d57058",
+   "raw_files": {
+    "fantom/short_belief_choice_accessible_fantom.json": "79e0c4e0b31e836f2e8c22b4dda3a314f4787b8359c8cb45353ac8e20697239c",
+    "fantom/short_belief_choice_inaccessible_fantom.json": "545f9ba88cba8b894230d3d3d706580e9f874decc1508cb6e40cc5476812997c",
+    "fantom/short_answerability_binary_accessible_fantom.json": "e463feab2ac9bb8f59fb0e1b6b21425e4475b9150a5f80deb23bd83f2cb43df4",
+    "fantom/short_answerability_binary_inaccessible_fantom.json": "39351e43c08fcd99270583b2742f4c76164f7128676303e59fb5424bdf6e12a2",
+    "fantom/short_infoaccessibility_binary_accessible_fantom.json": "74be4bf935f8dbf140e4636d41709e9e03bb54dc593d234cf41826327918926d",
+    "fantom/short_infoaccessibility_binary_inaccessible_fantom.json": "7fcb6926be9a34933b82f0d76c978d23894f7dc41e86fabcd5ae127c5839d56b"
+   },
+   "gold_dist": {
+    "B": 55,
+    "yes": 50,
+    "no": 50,
+    "A": 45
+   },
+   "official_source": {
+    "url": "https://storage.googleapis.com/ai2-mosaic-public/projects/fantom/fantom.tar.gz",
+    "sha256": "1d08dfa0ea474c7f83b9bc7e3a7b466eab25194043489dd618b4c5223e1253a4",
+    "matches_official_loader_expected_hash": true,
+    "local": "$TOMAUDIT_CACHE/evalpack/raw/fantom_official/"
+   }
+  }
+ }
+}

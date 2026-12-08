@@ -1,0 +1,12 @@
+PH-spk-full (k层嵌套, 静态说话人门)         dev1 next3 0.95 p=1.7e-52 击穿  next4 0.97 p=7.8e-55 击穿  why3 0.59 p=3.0e-19 击穿  why4 0.39 p=8.0e-10 击穿
+PH-spk-full (k层嵌套, 静态说话人门)         val1 next3 0.93 p=4.0e-48 击穿  next4 0.97 p=2.3e-54 击穿  why3 0.45 p=6.3e-12 击穿  why4 0.38 p=7.7e-09 击穿
+PH-cut1-spk (1刀, 不递归)              dev1 next3 0.55 p=1.4e-21 击穿  next4 0.42 p=2.1e-14 击穿  why3 0.14 p=3.7e-02  why4 0.09 p=2.4e-01
+PH-cut1-spk (1刀, 不递归)              val1 next3 0.45 p=5.0e-15 击穿  next4 0.35 p=1.4e-10 击穿  why3 0.08 p=4.6e-01  why4 0.08 p=4.6e-01
+PH-cutk-2-spk (k-2刀, 不递归)          dev1 next3 0.55 p=1.4e-21 击穿  next4 0.62 p=4.6e-26 击穿  why3 0.14 p=3.7e-02  why4 0.22 p=6.7e-04
+PH-cutk-2-spk (k-2刀, 不递归)          val1 next3 0.45 p=5.0e-15 击穿  next4 0.62 p=9.2e-26 击穿  why3 0.08 p=4.6e-01  why4 0.18 p=1.1e-02
+PH-cutk-2-exact (k-2刀, 递归)         dev1 next3 0.60 p=1.1e-24 击穿  next4 0.65 p=1.0e-27 击穿  why3 0.20 p=2.9e-03  why4 0.59 p=3.0e-19 击穿
+PH-cutk-2-exact (k-2刀, 递归)         val1 next3 0.50 p=1.1e-17 击穿  next4 0.65 p=2.1e-27 击穿  why3 0.15 p=3.7e-02  why4 0.53 p=2.1e-15 击穿
+N-pairgate-spk (0刀, 不递归)           dev1 next3 0.65 p=5.9e-28 击穿  next4 0.55 p=2.3e-21 击穿  why3 0.04 p=7.2e-01  why4 0.04 p=7.2e-01
+N-pairgate-spk (0刀, 不递归)           val1 next3 0.42 p=9.2e-14 击穿  next4 0.45 p=1.6e-15 击穿  why3 0.04 p=7.2e-01  why4 0.04 p=7.2e-01
+N-pairgate-exact (0刀, 递归)          dev1 next3 0.70 p=2.0e-31 击穿  next4 0.57 p=6.8e-23 击穿  why3 0.04 p=7.2e-01  why4 0.04 p=7.2e-01
+N-pairgate-exact (0刀, 递归)          val1 next3 0.50 p=1.1e-17 击穿  next4 0.50 p=3.2e-18 击穿  why3 0.04 p=7.2e-01  why4 0.04 p=7.2e-01

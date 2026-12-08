@@ -1,0 +1,298 @@
+path	purpose
+_build/hard/gate.py	exp005 · 困难梯子：出题与判定脚本
+_build/hard/judge.py	exp005 · 困难梯子：出题与判定脚本
+_build/hard/make_items.py	exp005 · 困难梯子：出题与判定脚本
+_build/hard/rebuild_check.py	exp005 · 困难梯子：出题与判定脚本
+_build/hard/run.py	exp005 · 困难梯子：出题与判定脚本
+_build/hard/select_opus.py	exp005 · 困难梯子：出题与判定脚本
+_build/order/build_dev.py	exp010 · 阶序天花板：出题、回放、判定脚本
+_build/order/build_set.py	exp010 · 阶序天花板：出题、回放、判定脚本
+_build/order/check_replay.py	exp010 · 阶序天花板：出题、回放、判定脚本
+_build/order/cmp_blind.py	exp010 · 阶序天花板：出题、回放、判定脚本
+_build/order/gates.py	exp010 · 阶序天花板：出题、回放、判定脚本
+_build/order/gen.py	exp010 · 阶序天花板：出题、回放、判定脚本
+_build/order/judge.py	exp010 · 阶序天花板：出题、回放、判定脚本
+_build/order/make_plan.py	exp010 · 阶序天花板：出题、回放、判定脚本
+_build/order/replay.py	exp010 · 阶序天花板：出题、回放、判定脚本
+_build/order/run.py	exp010 · 阶序天花板：出题、回放、判定脚本
+_build/order/scan.py	exp010 · 阶序天花板：出题、回放、判定脚本
+_build/order/test_order.py	exp010 · 阶序天花板：出题、回放、判定脚本
+_build/order-reduce/reduce.py	exp010/011/013 · 阶序归约脚本
+_build/order-reduce/reduce_explicit.py	exp010/011/013 · 阶序归约脚本
+_build/trueorder/anchor_cv.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/baseline_random.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/build_set.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/check_flat.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/check_regress.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/check_regress_cv.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/check_small.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/core.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/corecheck.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/coreonly.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/dbg.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/dbg2.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/feas.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/feas2.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/gen.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/judge.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/make_blind.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/make_plan.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/make_review.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/make_val.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/patch1.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/pool.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/pool_stats.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/prompt4.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/rate.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/ratep.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/replay.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/report_holdout.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/rules.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/rules_anchor.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/rules_flat.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/rules_r1.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/rules_r2c.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/rules_r2d.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/rules_r2g.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/rules_r3d.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/rules_r3g.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/rules_r4d.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/rules_r4g.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/rules_swap.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/run.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/scan.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/search.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/truecheck.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/trueorder/val_eval.py	exp011 · 真阶序：出题、核验与回归脚本
+_build/recert/certify.py	exp013 · 有效阶重认证脚本
+_build/recert/explore_xonly.py	exp013 · 有效阶重认证脚本
+_build/recert/out/explore_xonly.txt	exp013 · 有效阶重认证脚本（小结果文件）
+_build/recert/out/results.json	exp013 · 有效阶重认证脚本（小结果文件）
+_build/recert/run_recert.py	exp013 · 有效阶重认证脚本
+_build/lora/build_sets.py	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/ceiling4b.py	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/ceiling4b_cap.py	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/ceiling4b_report.py	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/ceiling4b_run.sh	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/ceiling4b_run16.sh	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/common.py	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/eval_ckpts.sh	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/eval_run.py	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/judge.py	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/lora_cfg.yaml	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/mlx_patch.py	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/q4_eval.py	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/rationale.py	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/s4.sh	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/s4_batch.sh	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/s4_tail.sh	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/s4r.sh	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/s5.sh	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/s5_prep.py	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/s5_run.sh	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/sealed_tools.py	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/sel_seed.sh	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/sel_watch.sh	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/select_s3.py	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/shortcut_report.py	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/stats.py	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/sweep.sh	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/to_mlx.py	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/token_stats.py	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/train.py	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/lora/tune_report.py	exp014 · LoRA 训练探针：建训练集、训练、评测、选步脚本
+_build/narrgen/behavior_templates.py	exp015 · 叙事骨架生成器 v1 与门
+_build/narrgen/certify_del.py	exp015 · 叙事骨架生成器 v1 与门
+_build/narrgen/gates.py	exp015 · 叙事骨架生成器 v1 与门
+_build/narrgen/gd_rules/deepseek.py	exp015 · 叙事骨架生成器 v1 与门
+_build/narrgen/gd_rules/gpt.py	exp015 · 叙事骨架生成器 v1 与门
+_build/narrgen/gen.py	exp015 · 叙事骨架生成器 v1 与门
+_build/narrgen/make_review.py	exp015 · 叙事骨架生成器 v1 与门
+_build/narrgen2/ablate_gc_v2.py	exp015 · 叙事骨架生成器 v2 与门
+_build/narrgen2/behavior_templates_v2.py	exp015 · 叙事骨架生成器 v2 与门
+_build/narrgen2/certify_del_v2.py	exp015 · 叙事骨架生成器 v2 与门
+_build/narrgen2/check_overlap_v2.py	exp015 · 叙事骨架生成器 v2 与门
+_build/narrgen2/gates_v2.py	exp015 · 叙事骨架生成器 v2 与门
+_build/narrgen2/gd_rules/deepseek.py	exp015 · 叙事骨架生成器 v2 与门
+_build/narrgen2/gd_rules/gpt.py	exp015 · 叙事骨架生成器 v2 与门
+_build/narrgen2/gen_v2.py	exp015 · 叙事骨架生成器 v2 与门
+_build/narrgen2/make_review_v2.py	exp015 · 叙事骨架生成器 v2 与门
+_build/narrgen2/textcheck_v2.py	exp015 · 叙事骨架生成器 v2 与门
+_build/delfix/make_v2b.py	exp015 · 删句修复核验脚本
+_build/delfix/old_semantics.py	exp015 · 删句修复核验脚本
+_build/delfix/recompute.py	exp015 · 删句修复核验脚本
+_build/pubaudit/judge.py	exp016 · 公开 ToM 基准捷径审计：解析、规则、判定
+_build/pubaudit/oracle_expl.py	exp016 · 公开 ToM 基准捷径审计：解析、规则、判定
+_build/pubaudit/oracle_hitom.py	exp016 · 公开 ToM 基准捷径审计：解析、规则、判定
+_build/pubaudit/parse.py	exp016 · 公开 ToM 基准捷径审计：解析、规则、判定
+_build/pubaudit/rules.py	exp016 · 公开 ToM 基准捷径审计：解析、规则、判定
+_build/pubaudit/split.py	exp016 · 公开 ToM 基准捷径审计：解析、规则、判定
+_build/pubaudit/spotcheck.py	exp016 · 公开 ToM 基准捷径审计：解析、规则、判定
+_build/gapa/a3/a3_sim.py	exp016/018/021/022 · 跨集分析、重切分、等价核验、exp022 冻结复现
+_build/gapa/a4/out/a5_stats_g4.out	exp016/018/021/022 · 跨集分析、重切分、等价核验、exp022 冻结复现（小结果文件）
+_build/gapa/a4/out/g4_sha256.txt	exp016/018/021/022 · 跨集分析、重切分、等价核验、exp022 冻结复现（小结果文件）
+_build/gapa/a4/run_analyze.py	exp016/018/021/022 · 跨集分析、重切分、等价核验、exp022 冻结复现
+_build/gapa/a4/run_eq.sh	exp016/018/021/022 · 跨集分析、重切分、等价核验、exp022 冻结复现
+_build/gapa/a4/run_model_any.py	exp016/018/021/022 · 跨集分析、重切分、等价核验、exp022 冻结复现
+_build/gapa/a4/tokcheck.py	exp016/018/021/022 · 跨集分析、重切分、等价核验、exp022 冻结复现
+_build/gapa/a5/a5_stats.py	exp016/018/021/022 · 跨集分析、重切分、等价核验、exp022 冻结复现
+_build/gapa/a5/hitom_xcell.py	exp016/018/021/022 · 跨集分析、重切分、等价核验、exp022 冻结复现
+_build/gapa/a5/hitom_xcell_sens.py	exp016/018/021/022 · 跨集分析、重切分、等价核验、exp022 冻结复现
+_build/gapa/a8/out/check.json	exp016/018/021/022 · 跨集分析、重切分、等价核验、exp022 冻结复现（小结果文件）
+_build/gapa/a8/out/resplit.json	exp016/018/021/022 · 跨集分析、重切分、等价核验、exp022 冻结复现（小结果文件）
+_build/gapa/a8/resplit.py	exp016/018/021/022 · 跨集分析、重切分、等价核验、exp022 冻结复现
+_build/gapa/a8/summarize.py	exp016/018/021/022 · 跨集分析、重切分、等价核验、exp022 冻结复现
+_build/gapa/exp022/out/result_check_val.json	exp016/018/021/022 · 跨集分析、重切分、等价核验、exp022 冻结复现（小结果文件）
+_build/gapa/exp022/out/result_fresh.json	exp016/018/021/022 · 跨集分析、重切分、等价核验、exp022 冻结复现（小结果文件）
+_build/gapa/exp022/run.py	exp016/018/021/022 · 跨集分析、重切分、等价核验、exp022 冻结复现
+_build/interlock/core.py	exp017 · 互锁构造生成器、规则与总跑脚本
+_build/interlock/gen.py	exp017 · 互锁构造生成器、规则与总跑脚本
+_build/interlock/rules.py	exp017 · 互锁构造生成器、规则与总跑脚本
+_build/interlock/run_all.py	exp017 · 互锁构造生成器、规则与总跑脚本
+_build/interlock/textcheck.py	exp017 · 互锁构造生成器、规则与总跑脚本
+_build/interlock/tpl.py	exp017 · 互锁构造生成器、规则与总跑脚本
+_build/humaudit/audit.py	exp018 · ToMBench 人写题审计脚本
+_build/humaudit/collapse.py	exp018 · ToMBench 人写题审计脚本
+_build/humaudit/spotcheck.py	exp018 · ToMBench 人写题审计脚本
+_build/humaudit/tomb.py	exp018 · ToMBench 人写题审计脚本
+_build/loadbear/cert.py	exp019 · 承重分析：生成器、规则、回归
+_build/loadbear/coef.py	exp019 · 承重分析：生成器、规则、回归
+_build/loadbear/depth.py	exp019 · 承重分析：生成器、规则、回归
+_build/loadbear/gen.py	exp019 · 承重分析：生成器、规则、回归
+_build/loadbear/lr.py	exp019 · 承重分析：生成器、规则、回归
+_build/loadbear/out/dev-val.lr.json	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/dev.cert.json	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/dev.depth.json	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/dev.rules.json	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/dev1-val1.lr.json	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/dev1.cert.json	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/dev1.depth.json	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/dev1.rules.json	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/ph-final.txt	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/ph-lr_ph.txt	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/ph-r_union.txt	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/pilot.cert.json	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/pilot.depth.json	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/pilot.rules.json	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/smoke.cert.json	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/smoke.rules.json	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/val.cert.json	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/val.depth.json	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/val.rules.json	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/val1.cert.json	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/val1.depth.json	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/out/val1.rules.json	exp019 · 承重分析：生成器、规则、回归（小结果文件）
+_build/loadbear/ph/final.py	exp019 · 承重分析：生成器、规则、回归
+_build/loadbear/ph/h.py	exp019 · 承重分析：生成器、规则、回归
+_build/loadbear/ph/lib.py	exp019 · 承重分析：生成器、规则、回归
+_build/loadbear/ph/lr_ph.py	exp019 · 承重分析：生成器、规则、回归
+_build/loadbear/ph/r_pairgate.py	exp019 · 承重分析：生成器、规则、回归
+_build/loadbear/ph/r_union.py	exp019 · 承重分析：生成器、规则、回归
+_build/loadbear/rules.py	exp019 · 承重分析：生成器、规则、回归
+_build/loadbear/run_model.py	exp019 · 承重分析：生成器、规则、回归
+_build/loadbear/run_rules.py	exp019 · 承重分析：生成器、规则、回归
+_build/loadbear/sem.py	exp019 · 承重分析：生成器、规则、回归
+_build/loadbear/tpl.py	exp019 · 承重分析：生成器、规则、回归
+_build/levelk/cert.py	exp020 · level-k 心智生成器、规则、总跑脚本
+_build/levelk/gen.py	exp020 · level-k 心智生成器、规则、总跑脚本
+_build/levelk/rules.py	exp020 · level-k 心智生成器、规则、总跑脚本
+_build/levelk/run_all.py	exp020 · level-k 心智生成器、规则、总跑脚本
+_build/levelk/world.py	exp020 · level-k 心智生成器、规则、总跑脚本
+_build/fprint/_agree.py	exp021 · 捷径指纹诊断：选题、似然、分类、恢复测试
+_build/fprint/analyze.py	exp021 · 捷径指纹诊断：选题、似然、分类、恢复测试
+_build/fprint/classify.py	exp021 · 捷径指纹诊断：选题、似然、分类、恢复测试
+_build/fprint/confmat.py	exp021 · 捷径指纹诊断：选题、似然、分类、恢复测试
+_build/fprint/gate.py	exp021 · 捷径指纹诊断：选题、似然、分类、恢复测试
+_build/fprint/pool.py	exp021 · 捷径指纹诊断：选题、似然、分类、恢复测试
+_build/fprint/queue1.sh	exp021 · 捷径指纹诊断：选题、似然、分类、恢复测试
+_build/fprint/queue2.sh	exp021 · 捷径指纹诊断：选题、似然、分类、恢复测试
+_build/fprint/queue3.sh	exp021 · 捷径指纹诊断：选题、似然、分类、恢复测试
+_build/fprint/r2/r2_recalc.py	exp021 · 捷径指纹诊断：选题、似然、分类、恢复测试
+_build/fprint/r2/r2_recalc2.py	exp021 · 捷径指纹诊断：选题、似然、分类、恢复测试
+_build/fprint/r2/r2_recalc3.py	exp021 · 捷径指纹诊断：选题、似然、分类、恢复测试
+_build/fprint/recover.py	exp021 · 捷径指纹诊断：选题、似然、分类、恢复测试
+_build/fprint/report_tables.py	exp021 · 捷径指纹诊断：选题、似然、分类、恢复测试
+_build/fprint/run_model.py	exp021 · 捷径指纹诊断：选题、似然、分类、恢复测试
+_build/fprint/select_set.py	exp021 · 捷径指纹诊断：选题、似然、分类、恢复测试
+_build/fprint/smoke_base.py	exp021 · 捷径指纹诊断：选题、似然、分类、恢复测试
+_build/fprint/surface.py	exp021 · 捷径指纹诊断：选题、似然、分类、恢复测试
+_build/exp030/analyze030.py	exp030 · 训练后指纹诊断：分析与排队脚本
+_build/exp030/q2_groups.py	exp030 · 训练后指纹诊断：分析与排队脚本
+_build/exp030/queue_formal.sh	exp030 · 训练后指纹诊断：分析与排队脚本
+_build/exp030/queue_smoke.sh	exp030 · 训练后指纹诊断：分析与排队脚本
+_build/exp030/run_one.sh	exp030 · 训练后指纹诊断：分析与排队脚本
+_build/exp030/smoke_digest.py	exp030 · 训练后指纹诊断：分析与排队脚本
+_build/apow/apow_report.py	exp030/021 · 功效与检出下限模拟
+_build/apow/apow_sim.py	exp030/021 · 功效与检出下限模拟
+_build/apow/diag_short.py	exp030/021 · 功效与检出下限模拟
+_build/evalpack/dryrun.py	exp014 · 评测包：冻结、提示、判分
+_build/evalpack/estimate.py	exp014 · 评测包：冻结、提示、判分
+_build/evalpack/freeze.py	exp014 · 评测包：冻结、提示、判分
+_build/evalpack/prompts.py	exp014 · 评测包：冻结、提示、判分
+_build/evalpack/score.py	exp014 · 评测包：冻结、提示、判分
+_build/evalpack/verify_fantom.py	exp014 · 评测包：冻结、提示、判分
+_build/paper10/_c.py	论文图 · 论文 5 张图的作图与数字核对脚本
+_build/paper10/bibcheck.py	论文图 · 论文 5 张图的作图与数字核对脚本
+_build/paper10/fig1.py	论文图 · 论文 5 张图的作图与数字核对脚本
+_build/paper10/fig2.py	论文图 · 论文 5 张图的作图与数字核对脚本
+_build/paper10/fig3.py	论文图 · 论文 5 张图的作图与数字核对脚本
+_build/paper10/fig4.py	论文图 · 论文 5 张图的作图与数字核对脚本
+_build/paper10/fig5.py	论文图 · 论文 5 张图的作图与数字核对脚本
+_build/paper10/numcheck.py	论文图 · 论文 5 张图的作图与数字核对脚本
+_build/order/vocab.json	exp010 · 判定脚本词表
+_build/lora/sealed0a_world_hashes.txt	exp014 · 0a 封存世界的哈希（只哈希，不含题）
+_build/lora/ceiling4b_ids.json	exp014 · ceiling4b 题号
+_build/lora/ceiling4b_ids50.json	exp014 · ceiling4b 题号（50 题版）
+scripts/delcheck/delcheck.py	exp015/017 · 删句核验与叙事事件模型（生成器依赖）
+scripts/delcheck/narrgen_ext.py	exp015 · 叙事生成器扩展（依赖 delcheck）
+scripts/delcheck/narrgen2_ext.py	exp015 · 叙事生成器 v2 扩展（依赖 delcheck）
+scripts/delcheck/test_overheard.py	exp015 · delcheck 回归测试
+_build/evalpack/manifest.json	exp014 · 评测包清单（题号与哈希，不含题面）
+_build/evalpack/estimate.md	exp014 · 评测包估算说明
+_build/evalpack/ids/cmmlu.txt	exp014 · 题号（仅 ID）
+_build/evalpack/ids/fantom.txt	exp014 · 题号（仅 ID）
+_build/evalpack/ids/gsm8k.txt	exp014 · 题号（仅 ID）
+_build/evalpack/ids/hitom.txt	exp014 · 题号（仅 ID）
+_build/evalpack/ids/simpletom.txt	exp014 · 题号（仅 ID）
+_build/evalpack/ids/tomi.txt	exp014 · 题号（仅 ID）
+_build/paper1/a5ns.py	论文图 · 图 4/5 数据读取
+_build/paper1/tab1_designs.py	论文图 · 图 1 时间线事实表
+_build/gapa/a3/out/a3.json	论文图 · 图 2/3 的测得噪声数据
+docs/research/024_arxiv/figs/fig1.pdf	论文图（矢量 PDF）
+docs/research/024_arxiv/figs/fig2.pdf	论文图（矢量 PDF）
+docs/research/024_arxiv/figs/fig3.pdf	论文图（矢量 PDF）
+docs/research/024_arxiv/figs/fig4.pdf	论文图（矢量 PDF）
+docs/research/024_arxiv/figs/fig5.pdf	论文图（矢量 PDF）
+engine/slab_engine/__init__.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/__main__.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/gen.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/gmat.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/hard.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/implicit_budget.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/implicit_runner.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/implicit_stats.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/know_build.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/know_ctrl.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/know_eval.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/know_gates.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/know_gen.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/know_ledger.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/know_pools.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/know_rules.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/know_run.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/ladder.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/perturb.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/pools.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/release.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/score.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/shells.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/shortcuts.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/slab_engine/world.py	出题引擎 / 判分 / 规则（论文 §3 生成器与攻击规则）
+engine/pyproject.toml	引擎依赖与锁文件
+engine/uv.lock	引擎依赖与锁文件
+engine/tests/test_engine.py	引擎单元测试
+engine/tests/test_hard.py	引擎单元测试
+engine/tests/test_know.py	引擎单元测试
+engine/tests/test_know_eval.py	引擎单元测试
+engine/tests/test_ladder.py	引擎单元测试
+_build/gapa/a5/a5_stats.out	图注数据源（论文 Fig 4/5）：a5_stats.py 输出

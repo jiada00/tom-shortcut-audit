@@ -1,0 +1,20 @@
+# exp020 runs
+
+格式按 `内部实验记录规范`。被测模型：无（全为规则 / LR 审计，花费 0）。题集 jsonl 不入库（`_build/levelk/out/`，仓外唯一副本，可由种子复现）。
+
+> 提交号说明：收工时按任务单 `git rebase main`，分支上的提交号全部改写；本目录内引用已统一换成 rebase 后的号（旧→新：dc85427→037de42 预登记 · 3b6454f→74b8534 R1 · d58c3eb→0b6fa71 · 2d0c795→b4b542f · 071ef3d→e4a4bc5）。先后顺序与内容不变。
+
+| 日期时间 | 谁 | 代码提交 | 命令 | 输入 | 被测 | 样本（计划/完成） | 花费 | 输出 | 状态 |
+|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-02 上午 | levelk · opus | 未提交（预登记前开发） | `python3 _build/levelk/gen.py --split smoke --per 30 --gate --out _build/levelk/out/smoke_g.jsonl` | 种子 29M 段 | — | 120/67（k1 30 · k2 30 · k3 7 · k4 0） | 0 | smoke_g.jsonl f286f073 | 作废（诊断用）：D∪C 门不可行，见 readme R0 / 第七节 3 |
+| 2026-12-02 上午 | levelk · opus | 未提交（预登记前开发） | `python3 _build/levelk/gen.py --split smoke --per 30 --out _build/levelk/out/smoke.jsonl` | 种子 29M 段 | — | 120/120 | 0 | smoke.jsonl b02d9db6 | 完成 |
+| 2026-12-02 上午 | levelk · opus | 未提交（预登记前开发，多次迭代规则与空操作表） | `PYTHONHASHSEED=0 uv run --with scikit-learn python _build/levelk/run_all.py --smoke _build/levelk/out/smoke.jsonl` | smoke.jsonl b02d9db6 | — | 120 对 / 认证作废 0 | 0 | `_build/levelk/tables_smoke.md` a6433849 | 完成（冒烟；判据 R0 据此定，正式数据前） |
+| 2026-12-02 中午 | levelk · opus | 037de42 + run_all 标签小修（未提交） | `PYTHONHASHSEED=0 uv run --with scikit-learn python _build/levelk/run_all.py --pilot` | 种子 20M 段 → pilot.jsonl f81a52d2 | — | 40/40（每格 10 对）；认证作废 0 | 0 | `_build/levelk/tables_pilot.md` 50ff3eb4 | 完成（试跑，击穿 8 处，不改判据） |
+| 2026-12-02 20:54 | levelk · opus | 0b6fa71（R1 后） | `PYTHONHASHSEED=0 uv run --with scikit-learn python _build/levelk/run_all.py` | 种子 21M/22M 段 → dev.jsonl e7be54e3 · val.jsonl dec2f294（各 400 对，首次生成于此次运行） | — | 800/800；认证作废 0 | 0 | `_build/levelk/tables.md` 8d94cabd · `out/tables.json` | 完成（正式 v1：判定格击穿 30 处，D·节点删层 / D·不对称 / G2 / C） |
+| 2026-12-02 21:00 | levelk · opus | 0b6fa71 | scratchpad `g2abl.py`、`g2abl2.py`、`anti.py`（诊断，不进判定；结果抄入 `diag_g2.md`） | dev/val 同上 | — | — | 0 | `diag_g2.md` | 完成（诊断：G2 击穿主要经 R-b 的 D 多数票与 D′/X 组合） |
+| 2026-12-02 21:01 | levelk · opus | b4b542f（r2_rules 冻结于此提交，sha256 56ffe0cf） | `PYTHONHASHSEED=0 uv run --with scikit-learn python _build/levelk/run_all.py --post --tag _post` | dev e7be54e3 · val dec2f294 · 新生成 diagdev.jsonl bfe5a613（23M）· diagval.jsonl 1c0aea8a（24M） | — | 1600/1600；认证作废 0 | 0 | `_build/levelk/tables_post.md` fdecb0f2 | 完成（P 族在 diag 段判：k3 浅特征LR .49/.52、他人看T .45/.46、半层LR .55/.58 击穿；k4 只有半层LR .50/.48 击穿） |
+| 2026-12-02 21:05 | levelk · opus | b4b542f + gen/run_all 加 `--round`（未提交） | scratchpad `dgate.py`（D 门出题率诊断，种子 23M 段） | — | — | k3：10/10（30k 次上限，中位约 1.2 万次）；k4：30k 上限 0/10，300k 上限 1/5（275,292 次） | 0 | 终端输出 | 完成（诊断：k4 加 D 门不可行，修订第 1 轮只做 k3） |
+| 2026-12-02 21:10 | levelk · opus | b4b542f + `--round` 改动（未提交） | `PYTHONHASHSEED=0 uv run --with scikit-learn python _build/levelk/run_all.py --round 1 --post` | r1dev（31M）待生成 | — | 0/200 | 0 | 无 | **跑崩**：gen.py `global MAX_TRIES` 写在用过之后（SyntaxError），未产出题；修后重跑 |
+| 2026-12-02 21:15 | levelk · opus | b4b542f + `--round` 修复（未提交，随 R3 提交） | `PYTHONHASHSEED=0 uv run --with scikit-learn python _build/levelk/run_all.py --round 1 --post` | 新生成 r1dev.jsonl fee5ea1e（31M）· r1val.jsonl 3067ebaf（32M），k=3 各 100 对 | — | 200/200；认证作废 0 | 0 | `_build/levelk/tables_r1.md` b8777bf9 | 完成（修订第 1 轮：D 族门内为 0；R ≤.36、C ≤.34、S′ ≤.33、X ≈0 不击穿；G1 .66/.73、G2 .66/.63、P 半层LR .56/.45 击穿；改动 75% 落在 w:T→O） |
+| 2026-12-02 21:20 | levelk · opus | 同上 | scratchpad `ogate.py`（D 门 + 只改他人参数，k3，种子 23.2M 段） | — | — | 6/8（100k 上限，2.7–8.7 万次） | 0 | 终端输出 | 完成（诊断：第 2 轮可行） |
+| 2026-12-02 21:25 | levelk · opus | e4a4bc5（R3 已提交） | `PYTHONHASHSEED=0 uv run --with scikit-learn python _build/levelk/run_all.py --round 2 --post` | 新生成 r2dev.jsonl 8178382b（41M）· r2val.jsonl f9b4cc1e（42M），k=3，D 门 + 只改他人参数，150k 次上限 | — | 200/186（dev 97 · val 89；出不满 3 + 11 对，照实记）；认证作废 0；尝试次数中位 3.4 万 / 4.0 万 | 0 | `_build/levelk/tables_r2.md` 52f71468 · `out/tables_r2.json` | 完成（修订第 2 轮：D 门内为 0；R ≤.26、S′ ≤.02、X ≤.01、D′ ≤.03 不击穿；**C 末步跟人躲人 .77/.72、只看人 .51/.61 击穿**；G1 .69/.66、G2 .67/.79 击穿；P 金标≠天真+浅票 .56/.65、朋友新位 .48/.49 击穿；G2+ .99/1.00 只报告；改动分布 w:O→O 61%、w:O→T 29%、base/swap:O 9%） |

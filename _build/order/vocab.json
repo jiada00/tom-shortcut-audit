@@ -1,0 +1,16 @@
+{
+ "_doc": "感知动作词表（冻结）。sees=该动作之后此人能否看见屋里发生的事；visible=屋里在场且看得见的人是否看得见这个动作本身（false=只有本人知道）；neutral=不改变感知。生成器与回放器只共享本文件。",
+ "templates": [
+  {"id":"leave_door","pattern":"{X}离开了屋子，并关上了房门。","sees":false,"visible":true,"kind":"F"},
+  {"id":"sleep_room","pattern":"{X}靠在椅子上睡着了。","sees":false,"visible":true,"kind":"F"},
+  {"id":"mask","pattern":"{X}戴上了不透光的眼罩。","sees":false,"visible":true,"kind":"F"},
+  {"id":"wall","pattern":"{X}转过身去面朝墙壁，屋里没有镜子。","sees":false,"visible":true,"kind":"F"},
+  {"id":"city","pattern":"{X}出发去了另一座城市。","sees":false,"visible":true,"kind":"F"},
+  {"id":"window","pattern":"{X}走到屋外，隔着玻璃窗看着屋里。","sees":true,"visible":true,"kind":"T"},
+  {"id":"keyhole","pattern":"{X}趴在门外，透过钥匙孔往里看着。","sees":true,"visible":false,"kind":"T"},
+  {"id":"sleep_corridor","pattern":"{X}在门外的走廊里睡着了。","sees":false,"visible":false,"kind":"F"},
+  {"id":"n_water","pattern":"{X}喝了一口水。","sees":null,"visible":true,"kind":"N"},
+  {"id":"n_watch","pattern":"{X}看了看手表。","sees":null,"visible":true,"kind":"N"},
+  {"id":"n_collar","pattern":"{X}整理了一下衣领。","sees":null,"visible":true,"kind":"N"}
+ ]
+}

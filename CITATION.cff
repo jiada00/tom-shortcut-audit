@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below (the paper replaces this once it has an identifier)."
+type: software
+title: "Auditing Higher-Order Theory-of-Mind Items for Shortcuts: One Rule Solves ToMBench's Second-Order False-Belief Questions"
+authors:
+  - family-names: "Zhao"
+    given-names: "Jiada"
+    orcid: "https://orcid.org/0009-0004-3602-3770"
+    email: "paper@zhaojiada.com"
+    affiliation: "Independent Researcher"
+license: Apache-2.0
+repository-code: "https://github.com/jiada00/tom-shortcut-audit"
+url: "https://github.com/jiada00/tom-shortcut-audit"
+abstract: "Code, generated item sets, pre-registration records and experiment records for the paper. Code is Apache-2.0; data and documentation are CC BY 4.0 (see README)."
+date-released: "2026-12-08"

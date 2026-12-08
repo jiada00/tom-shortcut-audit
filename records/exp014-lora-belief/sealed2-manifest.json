@@ -1,0 +1,13 @@
+{
+ "generated_by": "coordinating agent, 2026-12-02, build_sets.py --part sealed2 (lora 516b45b)",
+ "path": "$TOMAUDIT_CACHE/sealed/exp014/sealed2.jsonl",
+ "sha256": "d2984dc28166bec6a1c5d6e026aea7b2403f1a2fcf080306228ff6764bcc5069",
+ "rows": 11680,
+ "by_part": {"val2": 8400, "disc": 1600, "act": 1680},
+ "worlds": 1240,
+ "families": 1158,
+ "seed_commit_sha256": "a8cc79034ca3ecf964b76c721c21345a60b4cfb2e24f239730b691b745d787a9",
+ "overlap_worlds_with_sealed0a_or_val": 0,
+ "overlap_families_with_sealed0a_or_val": 0,
+ "sealed0a_world_hashes": "500 worlds / 497 families (sealed_tools.py on sealed/0a-v4)"
+}
